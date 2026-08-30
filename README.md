@@ -12,7 +12,7 @@ You can read more about my past work experiences, research, personal projects, a
 
 ### Tools I work with
 
-**Languages and databases**
+**Languages and Databases**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
