@@ -2,9 +2,9 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=jerrychen751&label=Profile+views&color=0A66C2&style=flat-square) [![Portfolio Website](https://img.shields.io/badge/Portfolio%20Website-181717?style=flat-square&logo=githubpages&logoColor=white)](https://jerrychen751.github.io/)
 
-I'm a Computer Science & Mathematics major at Georgia Tech, with concentrations in AI and Systems Architecture. In the past, I built full-stack applications, AI voice agents, RAG / Text-to-SQL systems, as well as data infrastructure and pipelines. My past experiences spanned a diverse set of fields, including manufacturing, healthcare, oceanography, and economic markets.
+Hi, and welcome to my GitHub profile! My name is Jerry, I'm an undergraduate studying Computer Science & Mathematics at Georgia Tech. I've gotten to work on some really cool projects in the past, such as building a computer vision model for near-real-time anomaly detection in the semiconductor manufacturing process or developing a voice agent platform to help clinics resolve more inbound scheduling calls autonomously.
 
-I strongly believe that the future holds a lot of cool things, and those things will be driven by advances in technology. So I'm doing my best to contribute!
+You can read more about my past work experiences, research, personal projects, and fun coding problems I've worked on here. I strongly believe that the future holds a lot of cool things, and those things will be driven by advances in technology. So I'm doing my best to contribute!
 
 **Major:** Computer Science and Mathematics
 
