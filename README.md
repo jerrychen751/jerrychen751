@@ -4,7 +4,7 @@
 
 Hi, and welcome to my GitHub profile! My name is Jerry, I'm an undergraduate studying Computer Science & Mathematics at Georgia Tech. I've gotten to work on some really cool projects in the past, such as building a computer vision model for near-real-time anomaly detection in the semiconductor manufacturing process or developing a voice agent platform to help clinics resolve more inbound scheduling calls autonomously.
 
-You can read more about my past work experiences, research, personal projects, and fun coding problems I've worked on at my personal site in the link above in profile. I strongly believe that the future holds a lot of cool things, and those things will be driven by advances in technology. So I'm doing my best to contribute!
+You can read more about my past work experiences, research, personal projects, and fun coding problems I've worked on at my [personal site](https://jerrychen751.github.io/) in the link above in profile. I strongly believe that the future holds a lot of cool things, and those things will be driven by advances in technology. So I'm doing my best to contribute!
 
 **Incoming:** Software Engineer Intern at LinkedIn (Summer 2027), Software Engineer Co-op at Analytic Partners (Spring 2027)
 
