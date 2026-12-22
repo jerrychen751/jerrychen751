@@ -6,6 +6,10 @@ Hi, and welcome to my GitHub profile! My name is Jerry, I'm an undergraduate stu
 
 You can read more about my past work experiences, research, personal projects, and fun coding problems I've worked on at my personal site in the link above in profile. I strongly believe that the future holds a lot of cool things, and those things will be driven by advances in technology. So I'm doing my best to contribute!
 
+**Incoming:** Software Engineer Intern at LinkedIn (Summer 2027), Software Engineer Co-op at Analytic Partners (Spring 2027)
+
+**Previously:** Software Engineer Intern at Texas Instruments
+
 **Major:** Computer Science and Mathematics
 
 **Selected coursework:** Object-Oriented Programming, Data Structures & Algorithms, Database Systems, Machine Learning, Operating Systems & Networks, Computer Architecture, Algorithm Design & Analysis, Robotics & Perception, Computing for Data Analytics
